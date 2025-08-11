@@ -1,0 +1,74 @@
+<div class="container-fluid">
+  <div class="main-container">
+    <!-- Header -->
+    <div class="header">
+      <h1><i class="fas fa-bolt"></i> Enerji Fatura Hesaplama Sistemi</h1>
+      <p class="mb-0">Müşteri faturaları ve belediye ödemelerini hesaplayın</p>
+    </div>
+
+    <div class="content">
+      <!-- Navigation Tabs -->
+      <ul class="nav nav-tabs mb-4" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button 
+            class="nav-link"
+            [class.active]="isTabActive('invoice')"
+            (click)="setActiveTab('invoice')"
+            type="button">
+            <i class="fas fa-calculator"></i> Fatura Hesaplama
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button 
+            class="nav-link"
+            [class.active]="isTabActive('municipality')"
+            (click)="setActiveTab('municipality')"
+            type="button">
+            <i class="fas fa-building"></i> Belediye Ödemeleri
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button 
+            class="nav-link"
+            [class.active]="isTabActive('status')"
+            (click)="setActiveTab('status')"
+            type="button">
+            <i class="fas fa-info-circle"></i> Sistem Durumu
+          </button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content">
+        
+        <!-- Fatura Hesaplama Tab -->
+        <div 
+          class="tab-pane fade"
+          [class.show]="isTabActive('invoice')"
+          [class.active]="isTabActive('invoice')"
+          *ngIf="isTabActive('invoice')">
+          <app-invoice-calculator></app-invoice-calculator>
+        </div>
+
+        <!-- Belediye Ödemeleri Tab -->
+        <div 
+          class="tab-pane fade"
+          [class.show]="isTabActive('municipality')"
+          [class.active]="isTabActive('municipality')"
+          *ngIf="isTabActive('municipality')">
+          <app-municipality-payments></app-municipality-payments>
+        </div>
+
+        <!-- Sistem Durumu Tab -->
+        <div 
+          class="tab-pane fade"
+          [class.show]="isTabActive('status')"
+          [class.active]="isTabActive('status')"
+          *ngIf="isTabActive('status')">
+          <app-system-status></app-system-status>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>

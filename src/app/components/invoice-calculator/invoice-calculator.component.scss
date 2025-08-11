@@ -1,0 +1,271 @@
+// Summary Cards Styles - HTML versiyonuna uygun
+.summary-card, .summary-card-btv, .summary-card-count {
+  background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 10px;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    font-weight: 500;
+  }
+}
+
+.summary-card-btv {
+  background: linear-gradient(135deg, #ff7b7b 0%, #ffb6c1 100%);
+}
+
+.summary-card-count {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+// Loading Animation
+.loading {
+  text-align: center;
+  padding: 50px;
+  
+  .spinner-border {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  p {
+    margin-top: 15px;
+    color: #6c757d;
+    font-weight: 500;
+  }
+}
+
+// Form Improvements
+.form-control, .form-select {
+  border-radius: 10px;
+  border: 2px solid #e9ecef;
+  padding: 12px 15px;
+  transition: all 0.3s ease;
+
+  &:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+  }
+
+  &.is-invalid {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+  }
+}
+
+// Button Improvements
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 10px;
+  padding: 12px 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+
+  &:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    transform: none;
+  }
+
+  .spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+  }
+}
+
+// Card Improvements
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  .card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 15px 15px 0 0 !important;
+    border: none;
+    padding: 20px 25px;
+
+    h4 {
+      margin: 0;
+      font-weight: 500;
+      
+      i {
+        margin-right: 10px;
+      }
+    }
+  }
+
+  .card-body {
+    padding: 25px;
+  }
+}
+
+// Table Improvements
+.table-responsive {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.table {
+  margin-bottom: 0;
+  
+  thead th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    font-weight: 500;
+    padding: 15px;
+    text-align: center;
+    
+    &:first-child {
+      border-top-left-radius: 10px;
+    }
+    
+    &:last-child {
+      border-top-right-radius: 10px;
+    }
+  }
+
+  tbody td {
+    padding: 12px 15px;
+    vertical-align: middle;
+    text-align: center;
+    border-color: #f1f3f4;
+
+    &:first-child {
+      text-align: left;
+    }
+
+    .text-primary {
+      color: #667eea !important;
+      font-weight: 600;
+    }
+
+    .badge {
+      font-size: 0.8rem;
+      padding: 5px 10px;
+    }
+  }
+
+  tfoot td {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    padding: 15px;
+    border-top: 2px solid #dee2e6;
+  }
+
+  &.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+    transform: scale(1.01);
+    transition: all 0.2s ease;
+  }
+}
+
+// Alert Improvements
+.alert {
+  border-radius: 10px;
+  border: none;
+  padding: 15px 20px;
+  
+  &.alert-success {
+    background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+    color: white;
+    
+    h5 {
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+  }
+
+  &.alert-danger {
+    background: linear-gradient(135deg, #ff4757 0%, #ff6b7d 100%);
+    color: white;
+  }
+
+  i {
+    margin-right: 8px;
+  }
+}
+
+// Invalid Feedback
+.invalid-feedback {
+  display: block;
+  font-size: 0.875rem;
+  margin-top: 5px;
+  color: #dc3545;
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .summary-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .table-responsive {
+    font-size: 0.85rem;
+  }
+
+  .btn-lg {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+}
+
+// Animation keyframes
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.summary-cards,
+.card {
+  animation: slideIn 0.5s ease-out;
+}
+
+// Print styles
+@media print {
+  .btn, .alert {
+    display: none !important;
+  }
+  
+  .card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}

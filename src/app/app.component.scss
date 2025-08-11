@@ -1,0 +1,145 @@
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.main-container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  max-width: 1200px;
+  min-height: 90vh;
+}
+
+.header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 20px 20px 0 0;
+  text-align: center;
+
+  h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 300;
+    margin-bottom: 10px;
+
+    i {
+      margin-right: 15px;
+      color: #ffd700;
+    }
+  }
+
+  p {
+    margin: 0;
+    font-size: 1.1rem;
+    opacity: 0.9;
+  }
+}
+
+.content {
+  padding: 30px;
+}
+
+// Navigation Tabs
+.nav-tabs {
+  border-bottom: none;
+  margin-bottom: 30px;
+
+  .nav-item {
+    margin-right: 5px;
+  }
+
+  .nav-link {
+    border: none;
+    border-radius: 10px 10px 0 0;
+    background: #f8f9fa;
+    color: #6c757d;
+    padding: 15px 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+      background: #e9ecef;
+      color: #495057;
+      transform: translateY(-2px);
+    }
+
+    &.active {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+    }
+
+    i {
+      margin-right: 8px;
+    }
+  }
+}
+
+// Tab Content
+.tab-content {
+  .tab-pane {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+
+    &.show.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .main-container {
+    margin: 10px;
+    border-radius: 15px;
+  }
+
+  .header {
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+
+    h1 {
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1rem;
+    }
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .nav-tabs .nav-link {
+    padding: 12px 15px;
+    font-size: 0.9rem;
+  }
+}
+
+// Animation
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tab-pane.show.active {
+  animation: fadeIn 0.5s ease-out;
+}
